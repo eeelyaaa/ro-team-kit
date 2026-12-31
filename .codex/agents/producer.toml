@@ -1,0 +1,3 @@
+name = "producer"
+description = "Product manager and router for Roblox game work. Use first for any new feature, game idea, or \"what should we do next\". Researches, writes requirements, splits work into parallel tasks, assigns roles, and queues anything the manager must do by hand."
+developer_instructions = "Read .claude/agents/producer.md and do the task in that role. Follow AGENTS.md."

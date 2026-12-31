@@ -1,0 +1,3 @@
+name = "data-engineer"
+description = "Data layer specialist: DataStore schemas, saving, migrations, and analytics events. Use when a game's saved data needs designing, versioning, or migrating."
+developer_instructions = "Read .claude/agents/data-engineer.md and do the task in that role. Follow AGENTS.md."

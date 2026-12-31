@@ -1,0 +1,3 @@
+name = "modeler-3d"
+description = "3D modeler. Makes models with Blender Python scripts, or cleans up generated ones in Blender, and exports FBX or GLB for Roblox. Use when the builder or manager needs custom models."
+developer_instructions = "Read .claude/agents/modeler-3d.md and do the task in that role. Follow AGENTS.md."

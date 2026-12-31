@@ -1,0 +1,3 @@
+name = "scripter"
+description = "Luau gameplay engineer. Use for game logic, server/client code, remotes, DataStores and saving, systems like inventory, currency, rewards, and combat. Works in the game's source tree."
+developer_instructions = "Read .claude/agents/scripter.md and do the task in that role. Follow AGENTS.md."

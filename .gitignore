@@ -1,0 +1,23 @@
+# Your games: each one is its own repository
+projects/*
+!projects/README.md
+
+# Big files you drop in
+vault/inbox/images/*
+!vault/inbox/images/.gitkeep
+vault/inbox/icons/*
+!vault/inbox/icons/.gitkeep
+vault/work/
+*.mp4
+*.mov
+
+# This computer only
+.env
+.env.*
+.DS_Store
+__pycache__/
+.locks/
+.venv/
+.venv-audio/
+.tools/
+.claude/settings.local.json

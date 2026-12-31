@@ -1,0 +1,3 @@
+name = "view-critic"
+description = "Judges what the player sees on screen at every step of a game (camera distance, height and angle, what menus and hints cover, where the action happens) as if playing it, then fixes the framing. Use for close-ups, aiming, building or crafting views, and whenever a view \"feels off\"."
+developer_instructions = "Read .claude/agents/view-critic.md and do the task in that role. Follow AGENTS.md."

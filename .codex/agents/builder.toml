@@ -1,0 +1,3 @@
+name = "builder"
+description = "World and level builder for Roblox Studio. Use for map layout, environment, terrain, set dressing, and placement plans or placement scripts. Hands model needs to the modeler-3d and lighting to the lighting-specialist."
+developer_instructions = "Read .claude/agents/builder.md and do the task in that role. Follow AGENTS.md."

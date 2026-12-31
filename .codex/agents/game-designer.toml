@@ -1,0 +1,3 @@
+name = "game-designer"
+description = "Game and systems designer. Owns the core loop, first session, progression, retention hooks, economy, and monetization design, with numbers the scripter can build. Use when the manager wants ideas, for any new game or feature that changes what the player does or earns, and when a game isn't holding players."
+developer_instructions = "Read .claude/agents/game-designer.md and do the task in that role. Follow AGENTS.md."

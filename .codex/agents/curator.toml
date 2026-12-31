@@ -1,0 +1,3 @@
+name = "curator"
+description = "Knowledge curator. Reads new observations and notes, turns them into tagged patterns, and proposes evidence-backed playbook changes for the manager's approval. Use after a playtest or when new notes have piled up."
+developer_instructions = "Read .claude/agents/curator.md and do the task in that role. Follow AGENTS.md."

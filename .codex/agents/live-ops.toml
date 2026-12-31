@@ -1,0 +1,3 @@
+name = "live-ops"
+description = "Publishing and live operations: game page, icon and thumbnails, compliance, analytics, update cadence. Use when preparing a release or planning what comes after launch."
+developer_instructions = "Read .claude/agents/live-ops.md and do the task in that role. Follow AGENTS.md."

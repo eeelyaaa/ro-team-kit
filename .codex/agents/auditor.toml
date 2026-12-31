@@ -1,0 +1,3 @@
+name = "auditor"
+description = "Audits an existing game against the playbooks and patterns for onboarding, retention, UI, feel, look, security, and performance, then routes prioritized fixes to roles. Use to find what to improve in a game, or before a release."
+developer_instructions = "Read .claude/agents/auditor.md and do the task in that role. Follow AGENTS.md."

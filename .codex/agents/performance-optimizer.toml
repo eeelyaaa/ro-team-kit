@@ -1,0 +1,3 @@
+name = "performance-optimizer"
+description = "Performance and phone optimization: part counts, streaming, memory, scripts, and UI cost. Use when a game lags or before release."
+developer_instructions = "Read .claude/agents/performance-optimizer.md and do the task in that role. Follow AGENTS.md."

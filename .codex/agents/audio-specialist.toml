@@ -1,0 +1,3 @@
+name = "audio-specialist"
+description = "Owns everything a player hears: the sound map, UI and gameplay sounds, footsteps, ambience, music, the mix, and volume settings. Finds sounds in the Creator Store or makes them, measures files it can't hear, and gives the manager a listening page to pick from. Use at the start of a game for sound direction, for every Feel pass, and whenever a game is silent or sounds cheap."
+developer_instructions = "Read .claude/agents/audio-specialist.md and do the task in that role. Follow AGENTS.md."

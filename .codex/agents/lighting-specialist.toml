@@ -1,0 +1,3 @@
+name = "lighting-specialist"
+description = "Lighting, atmosphere, and post-processing for Roblox places. Use when a place looks flat or bland, or a mood needs setting."
+developer_instructions = "Read .claude/agents/lighting-specialist.md and do the task in that role. Follow AGENTS.md."

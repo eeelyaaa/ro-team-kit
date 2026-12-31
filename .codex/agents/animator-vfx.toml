@@ -1,0 +1,3 @@
+name = "animator-vfx"
+description = "Animation and visual effects: character and object animation specs, particles, tweens, and \"juice\". Use when a game feels flat or lacks feedback."
+developer_instructions = "Read .claude/agents/animator-vfx.md and do the task in that role. Follow AGENTS.md."
