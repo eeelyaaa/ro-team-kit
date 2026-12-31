@@ -168,5 +168,6 @@ Already have a game? Use `new-project` to add it, then ask for what you want: "A
 - **Your AI tool can read and change any place you can open in Studio, not only the one that's open.** Save first, and try it in a test place before a game you care about.
 - **Never paste passwords, keys or your Roblox cookie** into a chat or a file here.
 - **Roblox changes often.** Each note says when it was checked. If something looks outdated, tell the team to check the official page.
+- **The kit is free.** If it helped you, there's a [T-shirt with the robots on it](https://www.roblox.com/catalog/90343888473950/Ro-Team-Robot-Crew). That's the tip jar.
 - **Read `CREDITS.md`** for the work this builds on.
 - Not made by or connected to Roblox, Anthropic, OpenAI or Google.
