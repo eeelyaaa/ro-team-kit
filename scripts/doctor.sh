@@ -68,9 +68,13 @@ echo "Vault and team files"
 vpy="$anypy"
 if [ -n "$vpy" ]; then "$vpy" "$root/scripts/vault_index.py" --check | sed 's/^/  /'; else echo "  NOTE     no Python found, so the vault and team files were not checked"; fi
 
-if command -v claude >/dev/null 2>&1 && claude mcp get figcraft >/dev/null 2>&1; then
-  echo "FigCraft MCP: registered"
-else
-  echo "FigCraft MCP (optional design tool): not found in Claude Code, the only tool this script can check. In another AI tool, ask it to list its FigCraft tools. Setup: vault/roblox-docs/figcraft-mcp.md"
-fi
+echo "Connections for this folder (scripts/connect_tools.py; /setup-ro-team does it for you)"
+if [ -e "/c/Program Files/ArtCraft/FigCraft/figcraft-cli.exe" ] || command -v figcraft-cli >/dev/null 2>&1; then ok "FigCraft installed"
+elif [ -d /Applications/FigCraft.app ]; then note "FigCraft app installed. On a Mac your AI also needs the separate figcraft-cli zip from the same page"
+else note "FigCraft not found (recommended, for designing the map and menus): https://github.com/storytold/figcraft/releases/latest"; fi
+for n in Roblox_Studio figcraft; do
+  if grep -qs "\"$n\"" "$root/.mcp.json"; then ok "$n connected here"
+  elif command -v claude >/dev/null 2>&1 && (cd "$root" && claude mcp get "$n") >/dev/null 2>&1; then ok "$n connected in Claude Code"
+  else note "$n not connected for this folder. Your AI tool may have it in its own settings: ask it to list its tools"; fi
+done
 echo "Needed and missing: $missing"

@@ -63,45 +63,60 @@ Each agent is an AI helper with one job and its own guide. Why not one AI for ev
 
 ## Install
 
-### 1. Get these
-- **[Roblox Studio](https://create.roblox.com/)**, up to date.
-- **[Python](https://www.python.org/downloads/)** 3.9 or newer. On Windows, tick "Add to PATH" in the installer.
-- **[Git](https://git-scm.com/downloads)**. On Windows it includes Git Bash, which the team uses.
-- **One AI tool:**
+You do three things, and your AI does the rest.
 
-| You have | Install | Windows (PowerShell) | Mac (Terminal) | Start it with |
+### 1. Get Roblox Studio and one AI tool
+- **[Roblox Studio](https://create.roblox.com/)**, up to date.
+- **One AI tool.** Each has a desktop app, which is easiest if you're new. Or use the terminal, the window where you type commands (close and reopen it after installing). Check the tool's age limit first: Claude, for example, is for 18 and over.
+
+| You have | App and guide | Terminal, Windows (PowerShell) | Terminal, Mac | Start it with |
 |---|---|---|---|---|
-| Claude (Pro or higher) | [Claude Code](https://code.claude.com/docs/en/setup) | `irm https://claude.ai/install.ps1 \| iex` | `curl -fsSL https://claude.ai/install.sh \| bash` | `claude` |
+| Claude (Pro or higher) | [Claude](https://code.claude.com/docs/en/desktop) | `irm https://claude.ai/install.ps1 \| iex` | `curl -fsSL https://claude.ai/install.sh \| bash` | `claude` |
 | ChatGPT (Plus or higher) | [Codex](https://learn.chatgpt.com/docs/codex/cli) | `irm https://chatgpt.com/codex/install.ps1 \| iex` | `curl -fsSL https://chatgpt.com/codex/install.sh \| sh` | `codex` |
 | Gemini | [Antigravity](https://antigravity.google/docs/getting-started/) | `irm https://antigravity.google/cli/install.ps1 \| iex` | `curl -fsSL https://antigravity.google/cli/install.sh \| bash` | `agy` |
 
 What each plan includes changes, so check the linked page. (Commands checked 2026-12-30.)
 
 ### 2. Get the kit
-On this page, press **Code**, then **Download ZIP**, and unzip it. Or, with Git: press **Code**, copy the address, and run `git clone` followed by that address.
+On this page, press **Code**, then **Download ZIP**. Unzip it (Windows: right-click the file, **Extract All**) and put the folder where you want to keep it. Already use Git? `git clone` works too.
 
-### 3. Connect Roblox Studio
-1. Open Studio and open a place. An empty Baseplate is fine.
-2. Open **Assistant**, press **…**, then **Manage MCP Servers**.
-3. Turn on **Enable Studio as MCP server**.
-4. Under **Quick connect**, turn on your AI tool. Not in the list? Restart Studio after installing it. If it still isn't there, follow [Roblox's guide](https://create.roblox.com/docs/studio/mcp).
-5. Restart your AI tool. A green dot in that same Studio panel means it's connected.
+### 3. Open the kit's folder in your AI tool and type
 
-**What your AI may do:** click **MCP** at the bottom right of Studio, then **MCP Permissions**. You choose per game, and **Balanced** is a good start. Turn on more only when a task needs it, and turn it off again after. Some permissions can spend Robux or change a live game. ([Roblox's guide](https://create.roblox.com/docs/studio/mcp-open-cloud), checked 2026-12-31)
+The right folder is the one with `README.md` in it. In the Claude app, open the **Code** tab and choose that folder.
+
+```
+/setup-ro-team
+```
+
+In Codex it is `$setup-ro-team`. In any tool you can also say: "Follow `.claude/commands/setup-ro-team.md`."
+
+It checks what's missing, asks before it installs anything, connects Roblox Studio and FigCraft for this folder, and tests that it works. It also tells you the few clicks only you can do, such as the switch inside Studio. At the end it asks you to start a new chat and type the same command once more, so it can test everything.
+
+### What it sets up
+| Tool | For | Needed? |
+|---|---|---|
+| [Git](https://git-scm.com/downloads) | Saving steps you can go back to | Yes |
+| [Python](https://www.python.org/downloads/) 3.9 or newer | The team's helper scripts | Yes |
+| Studio's MCP server | MCP is how an AI connects to an app: the cable between your AI and Roblox Studio | Yes |
+| [FigCraft](https://github.com/storytold/figcraft), a free design app | Drawing the map and menus, so you can say yes or no before anything is built | Recommended. Without it you get simple sketches |
+| [Blender](https://www.blender.org/download/) | Your own 3D models | Only if you want them |
+| An image generator you already pay for | Concept art and icons. The team tells you the cost and asks first | No |
+
+### What your AI may do in Studio
+Click **MCP** at the bottom right of Studio, then **MCP Permissions**. You choose per game, and **Balanced** is a good start. Turn on more only when a task needs it, and turn it off again after. Some permissions can spend Robux or change a live game. ([Roblox's guide](https://create.roblox.com/docs/studio/mcp-open-cloud), checked 2026-12-31)
 
 **Testing saves** needs two switches, on a test game only: **File > Experience Settings > Security > Enable Studio Access to API Services**, and in MCP Permissions, under **Save & load data**, reading and updating data stores.
 
-### 4. Say hello
-Open a terminal **in the kit's folder** (Windows: right-click inside the folder, **Open in Terminal**), start your AI tool, and type:
+<details>
+<summary>Prefer to set it up by hand?</summary>
 
-> Read AGENTS.md. Run scripts/doctor.sh and tell me what's missing. Then check that you can see my open Studio.
+1. Install Git, Python (on Windows, tick "Add to PATH") and FigCraft from the links above. FigCraft on Windows: the [file](https://github.com/storytold/figcraft/releases/latest) ending in `windows-x64.msi`. On a Mac: the `.dmg` and the `figcraft-cli` zip, unzipped into a folder that stays.
+2. In Studio, open **Assistant**, press **…**, then **Manage MCP Servers**, and turn on **Enable Studio as MCP server**.
+3. In the kit's folder, run `bash scripts/doctor.sh` to see what's missing.
+4. Run `python scripts/connect_tools.py` to see the connection settings, and again with `--write` to save them. On a Mac, type `python3`, and add `--figcraft` with the folder of the unzipped `figcraft-cli`.
+5. Start a new chat in the folder and ask: "Can you see my open Studio and your FigCraft tools?"
 
-### Optional
-| Tool | For |
-|---|---|
-| [Blender](https://www.blender.org/download/) | Your own 3D models |
-| [FigCraft](https://github.com/storytold/figcraft) | Designing the map and menus before they're built. Setup: `vault/roblox-docs/figcraft-mcp.md` |
-| An image generator you already pay for | Concept art and icons. The team tells you the cost and asks first |
+</details>
 
 ## Make your first game
 
@@ -125,6 +140,7 @@ Already have a game? Use `new-project` to add it, then ask for what you want: "A
 
 | Command | What it does |
 |---|---|
+| `setup-ro-team` | Installs and connects what the kit needs, and tests it |
 | `pitch` | Turns an idea into a plan you approve |
 | `build` | Builds the game from that plan |
 | `new-project` | Adds a game you already have |

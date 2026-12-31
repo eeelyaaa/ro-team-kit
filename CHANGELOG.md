@@ -2,4 +2,4 @@
 
 ## 1.0.0 (2026-12-31)
 
-First version: 18 roles, 10 commands, 8 Roblox skills, guides for every role, notes on the official docs, and eight starter patterns. Set up for Claude Code, Codex and Antigravity.
+First version: 18 roles, 11 commands (`setup-ro-team` does the install), 8 Roblox skills, guides for every role, notes on the official docs, and eight starter patterns. Set up for Claude Code, Codex and Antigravity.

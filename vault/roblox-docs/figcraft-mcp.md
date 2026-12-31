@@ -1,5 +1,5 @@
 # FigCraft and its MCP server
-Checked: 2026-11-11 (FigCraft docs); Windows notes to 2026-12-07
+Checked: 2026-12-31 (install and connection, FigCraft docs for 0.21); the rest 2026-11-11, Windows notes to 2026-12-07
 
 Written from FigCraft's own docs (`docs/mcp.md` and the README in
 https://github.com/storytold/figcraft, CLI 0.18.0). Re-check after a FigCraft update; the tool list is from the
@@ -15,22 +15,23 @@ images (best effort for the foreign formats).
 
 ## Where it installs
 - Windows (default folder): app `C:\Program Files\ArtCraft\FigCraft\figcraft.exe`, CLI `figcraft-cli.exe` beside it.
-- macOS: the CLI ships as a separate zip. Not tested.
+- Downloads: https://github.com/storytold/figcraft/releases/latest. Windows: the `windows-x64.msi`. macOS: the `.dmg`, plus the separate `figcraft-cli-...-macos-universal.zip` for the CLI. Mac not tested.
 
 ## The MCP server
-Register it in your AI tool as a command with these arguments (Claude Code form shown):
-`claude mcp add -s user figcraft -- "C:\Program Files\ArtCraft\FigCraft\figcraft-cli.exe" mcp --automation-read-root "<this folder>" --automation-write-root "<this folder>"`
+`/setup-ro-team` does this. By hand: `python scripts/connect_tools.py --write` writes it for this folder, for Claude Code,
+Codex and Antigravity. Or register it yourself with these arguments (Claude Code form shown):
+`claude mcp add -s user figcraft -- "C:\Program Files\ArtCraft\FigCraft\figcraft-cli.exe" mcp --headless --automation-read-root "<this folder>" --automation-write-root "<this folder>"`
 
 Since CLI 0.19.0, headless `mcp` exits without the two folder arguments (it shows as "Connection closed"). The server
-can only read and write inside those folders. The other route is the ArtCraft Launcher's AI agents switch, which sends
-calls to the open app window. A session started before you registered the server does not have its tools: start a
+can only read and write inside those folders. `<this folder>` is the full path of the kit's folder. A session started before you registered the server does not have its tools: start a
 new one. In Claude Code the tools appear as `mcp__figcraft__*`.
 
 Two ways to run it:
-- **Headless** (the command above): `figcraft-cli mcp`. No window; one untitled document per session until a
+- **Headless** (the command above): `figcraft-cli mcp --headless`. No window; one untitled document per session until a
   file is opened. Work is lost unless `save_file` is called.
-- **Attached** (not tested): start the app with `figcraft --control <port>`, register a second server
-  `figcraft-cli mcp --attach <port>`. The manager then watches every change live in the app.
+- **In the open window** (from FigCraft's docs, not tested): in FigCraft, Preferences > Integrations > AI agents, the
+  manager ticks **Let AI agents use this window**. Register the server without `--headless`, with FigCraft's agent folder
+  (`Documents/ArtCraft/Agents/FigCraft`) as both folders, then restart the AI tool. The manager watches every change live.
 
 Tools (19, listed by the server): `list_commands`, `run_command`, `batch`, `create_node`, `set_properties`,
 `inspect_document`, `get_node`, `select`, `export`, `screenshot`, `open_file`, `save_file`, `undo`, `redo`,
@@ -67,4 +68,4 @@ Conventions from its docs:
 - **Scripted checks on a mockup:** `figcraft-cli convert file out.json` dumps every node (size, transform, font size), so text-floor, touch-target and overlap rules run without Studio; a text box taller than 1.6 times its font size has wrapped.
 - **Page layout:** a file built by script needs a layout helper for top-level frames (spacing, rows, labels) and an overlap check; boards landed on top of each other without one.
 - **Git Bash:** export scripts needed `TMPDIR` set to a Windows path.
-- Not tested: `.fig` import, the attached mode, the Mac.
+- Not tested: `.fig` import, working in the open window, the Mac.

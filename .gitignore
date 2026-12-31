@@ -12,6 +12,9 @@ vault/work/
 *.mov
 
 # This computer only
+.mcp.json
+.codex/config.toml
+.agents/mcp_config.json
 .env
 .env.*
 .DS_Store

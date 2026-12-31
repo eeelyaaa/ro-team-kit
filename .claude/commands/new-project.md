@@ -28,4 +28,4 @@ Add this game: $ARGUMENTS
 5. Ask where the code should live from now on. In `src/` (recommended: every change can be undone) the tech-lead sets up a sync, and tests it on the backup copy first, because a wrong first sync can overwrite scripts. If the manager prefers to keep editing in Studio, write that in `team/CLAUDE.md` and refresh the copy in `src/` after each change.
 6. The map, models and UI stay in the place. Note in `team/CLAUDE.md` that they exist only there, so the manager must save it.
 
-If the Studio MCP isn't connected, stop after step 2 and give the manager the steps to connect it (in the kit's `README.md`).
+If the Studio MCP isn't connected, stop after step 2 and run `/setup-ro-team` first.
