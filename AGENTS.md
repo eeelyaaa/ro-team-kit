@@ -32,6 +32,8 @@ If your tool has no slash commands, open `.claude/commands/<name>.md` and follow
 - Doing the asked work well needs no permission: menus that fit a phone, a response to every press, one consistent style.
 - When an instruction is unclear or asks for the opposite of what a player would expect, say back in one line what you will build.
 
+**Send pictures as you work.** The manager may be looking from a phone. When there is something new to see (a concept, the first finished example, a finished screen, model or part of the map), put a picture of it into the chat, big enough to read on a phone, with one short question. If your tool has a way to send a file to the user, use that. If it can't show pictures, give the file's path. Carry on with other work while you wait. Helpers return the picture's path and the main chat sends it.
+
 **Always ask first:** publishing, spending Robux or money, prices, account and group settings, uploads the manager hasn't approved, deleting something you didn't make, `git push`. **Only the manager does:** signing in, entering passwords or payment details, granting permissions. Commit only when asked, or when an approved build plan allows it.
 
 ## Two ways of working

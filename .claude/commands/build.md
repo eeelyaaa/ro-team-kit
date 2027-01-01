@@ -24,7 +24,7 @@ Where a step says to launch a role, launch it as a helper (or do its work yourse
 ## 2. Milestones
 For each milestone in `team/pack/build-plan.md`, in order, until the handoff or the `until M<n>` the manager gave:
 1. Launch the `producer` role to plan it onto the board.
-2. Launch the roles in waves, side by side where their files don't overlap. Look at the results on screen yourself. The world and models are built to the approved map (`team/pack/map/`); a change to its layout is a question for the manager, not a team call.
+2. Launch the roles in waves, side by side where their files don't overlap. Look at the results on screen yourself, and send the manager pictures of what is new ("Send pictures as you work" in `AGENTS.md`). The world and models are built to the approved map (`team/pack/map/`); a change to its layout is a question for the manager, not a team call.
 3. Run the milestone's gate from the playbook and fix what it finds.
 4. Commit locally if the approval allows it. Update `build-state.md`. Go on.
 
